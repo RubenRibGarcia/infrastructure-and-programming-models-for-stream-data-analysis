@@ -8,7 +8,7 @@
       name: metrics-dashboard
       services:
         - name: influxdb
-          image: influxdb:1.8-alpine
+          image: influxdb:1.13.2-meta-alpine
           container_name: influxdb
           ports:
             - "8086:8086"
