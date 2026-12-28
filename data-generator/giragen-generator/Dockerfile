@@ -1,4 +1,4 @@
-FROM adoptopenjdk/openjdk11:debianslim-jre
+FROM adoptopenjdk/openjdk11:x86_64-windows-jre-11.0.4_11
 
 WORKDIR /
 COPY target/giragen-generator-shaded.jar giragen-generator.jar
