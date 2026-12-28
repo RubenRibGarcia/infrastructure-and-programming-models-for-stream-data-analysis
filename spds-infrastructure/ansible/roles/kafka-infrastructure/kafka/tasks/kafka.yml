@@ -28,7 +28,7 @@
           files:
             - { src: "{{ playbook_dir }}/../roles/metrics-monitor/agent/files/jolokia-jvm-1.6.2-agent.jar", from: jolokia-jvm-1.6.2-agent.jar, to: "/opt/kafka/jolokia-jvm-1.6.2-agent.jar" }
         - name: kafka-drop
-          image: obsidiandynamics/kafdrop:3.27.0
+          image: obsidiandynamics/kafdrop:3.31.0
           container_name: kafka-web-ui
           ports:
             - "9000:9000"
